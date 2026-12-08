@@ -44,3 +44,9 @@ tashkent-investors/
 ├── style.css         # Styling & responsive design
 ├── script.js         # Interactive elements & logic
 └── README.md         # Project documentation
+
+
+
+
+Download: 
+git clone [https://github.com/tfaokki/tashkent-investors.git](https://github.com/tfaokki/tashkent-investors.git)
